@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fruit_corn",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 1.0660721194710732e-07,
+    "symmetricDifference": 7.352662539095167e-07,
+    "overlapArea": 1.0604708222672343e-08
+  },
+  {
+    "id": "fruit_corn",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.3116210340058387e-07,
+    "symmetricDifference": 1.0813396982478282e-06,
+    "overlapArea": 5.040055839344859e-08
+  },
+  {
+    "id": "fruit_banana",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 1.298774865432506e-07,
+    "symmetricDifference": 4.401692776934141e-08,
+    "overlapArea": 5.604124453384429e-08
+  },
+  {
+    "id": "fruit_banana",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.5714876067107753e-07,
+    "symmetricDifference": 9.220704854512318e-08,
+    "overlapArea": 3.939439920941368e-07
+  },
+  {
+    "id": "fruit_pomegranate",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 7.888070197026309e-08,
+    "symmetricDifference": 6.604480762284481e-08,
+    "overlapArea": 1.1710289982147515e-07
+  },
+  {
+    "id": "fruit_pomegranate",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.329832910457185e-07,
+    "symmetricDifference": 5.8640066111920186e-08,
+    "overlapArea": 1.750104274833575e-07
+  },
+  {
+    "id": "fruit_cherry",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 8.392928574352254e-08,
+    "symmetricDifference": 5.124390698718617e-07,
+    "overlapArea": 3.39787220582366e-09
+  },
+  {
+    "id": "fruit_cherry",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.5157886057437508e-07,
+    "symmetricDifference": 7.463807676426107e-07,
+    "overlapArea": 2.0557490643113852e-07
+  }
+]

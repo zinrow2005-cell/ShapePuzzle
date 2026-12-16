@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fruit_pine",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 3.9358249992460514e-08,
+    "symmetricDifference": 1.1358423318563737e-07,
+    "overlapArea": 2.4714609025977552e-08
+  },
+  {
+    "id": "fruit_pine",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 8.518695748804817e-08,
+    "symmetricDifference": 1.5355461733170678e-06,
+    "overlapArea": 1.7774618754629046e-07
+  },
+  {
+    "id": "fruit_avocado",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 9.355398677968196e-08,
+    "symmetricDifference": 2.583024327762473e-08,
+    "overlapArea": 6.794107321184129e-08
+  },
+  {
+    "id": "fruit_avocado",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.5481347315215999e-07,
+    "symmetricDifference": 5.635905287112997e-07,
+    "overlapArea": 1.8973696569446474e-07
+  },
+  {
+    "id": "fruit_mangosteen",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 5.5602888959782604e-08,
+    "symmetricDifference": 7.901077536676127e-08,
+    "overlapArea": 9.34633135329932e-08
+  },
+  {
+    "id": "fruit_mangosteen",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 2.035136059674869e-07,
+    "symmetricDifference": 1.6348045124275207e-06,
+    "overlapArea": 1.973749021999538e-07
+  },
+  {
+    "id": "fruit_orange",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 1.1284642109643528e-07,
+    "symmetricDifference": 2.8396467004719594e-07,
+    "overlapArea": 1.591060936334543e-07
+  },
+  {
+    "id": "fruit_orange",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.4014358562519647e-07,
+    "symmetricDifference": 5.060217092879571e-07,
+    "overlapArea": 2.5566168915247545e-07
+  },
+  {
+    "id": "fruit_dragon",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 1.3489087624662943e-07,
+    "symmetricDifference": 3.2466539997416666e-07,
+    "overlapArea": 1.622975105419755e-07
+  },
+  {
+    "id": "fruit_dragon",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 2.1922983428623866e-07,
+    "symmetricDifference": 1.1078545606507326e-06,
+    "overlapArea": 1.3825774658471346e-07
+  },
+  {
+    "id": "fruit_mango",
+    "mode": "basicPieces",
+    "count": 6,
+    "maxErrorPct": 9.710290349573825e-08,
+    "symmetricDifference": 9.558272637266718e-08,
+    "overlapArea": 5.4569682106375694e-12
+  },
+  {
+    "id": "fruit_mango",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 1.4081710242308532e-07,
+    "symmetricDifference": 4.6953610782080046e-07,
+    "overlapArea": 2.203705662395805e-07
+  }
+]

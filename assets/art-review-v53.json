@@ -1,0 +1,58 @@
+{
+  "newArtwork": "festival_christmas53",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_all",
+      "pieces": 9,
+      "error": 0.0109212918052215,
+      "gap": 0.0,
+      "overlap": 1.528887666330305e-08,
+      "markedFaceSeamLength": 52.13297563626803
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "festival_wisteria:art50",
+      "pieces": 20,
+      "error": 1.2453449382832105e-08,
+      "gap": 2.8496031426479316e-10,
+      "overlap": 1.817708940369587e-10,
+      "markedFaceSeamLength": 75.6451670255011
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_siblings",
+      "pieces": 9,
+      "error": 1.4876988529977098e-12,
+      "gap": 0.0,
+      "overlap": 1.8189894035458565e-14,
+      "markedFaceSeamLength": 57.555882007072476
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_wisteria:art50",
+      "pieces": 20,
+      "error": 1.1102230246251565e-13,
+      "gap": 0.0,
+      "overlap": 2.546585164964199e-13,
+      "markedFaceSeamLength": 84.61328291163382
+    }
+  ],
+  "pending": [
+    "festival_halloween",
+    "festival_hanami",
+    "festival_beach",
+    "festival_autumn",
+    "festival_cooking",
+    "festival_birthday"
+  ]
+}

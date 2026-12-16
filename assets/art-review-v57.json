@@ -1,0 +1,84 @@
+{
+  "newArtwork": "festival_maple57",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_wisteria",
+      "pieces": 9,
+      "errorPercent": 0.00854135875525408,
+      "gap": 2.8745927383236336e-10,
+      "overlap": 3.219611244276166e-10,
+      "faceSeamLength": 40.60274263645903,
+      "candidateCount": 24
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "nine",
+      "pieces": 20,
+      "errorPercent": 1.2453338360529642e-08,
+      "gap": 2.833645383352573e-08,
+      "overlap": 1.8078935681842268e-08,
+      "faceSeamLength": 49.373109500234435,
+      "candidateCount": 24
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "nine",
+      "pieces": 9,
+      "errorPercent": 3.1258329258321282e-09,
+      "gap": 0.0,
+      "overlap": 0,
+      "faceSeamLength": 33.76697224562864,
+      "candidateCount": 28
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_wisteria:art50",
+      "pieces": 20,
+      "errorPercent": 1.1102230246251565e-13,
+      "gap": 0.0,
+      "overlap": 0,
+      "faceSeamLength": 76.19683623195212,
+      "candidateCount": 28
+    }
+  ],
+  "faceRegions": [
+    [
+      20,
+      36,
+      5.5,
+      8.8
+    ],
+    [
+      42,
+      40,
+      6.0,
+      8.7
+    ],
+    [
+      63,
+      29,
+      6.3,
+      9.3
+    ],
+    [
+      87,
+      46,
+      6.2,
+      9.2
+    ]
+  ],
+  "pending": [
+    "festival_kitchen",
+    "festival_birthday"
+  ]
+}

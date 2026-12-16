@@ -1,0 +1,110 @@
+[
+  {
+    "id": "festival_wisteria",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10
+  },
+  {
+    "id": "festival_wisteria",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10
+  },
+  {
+    "id": "festival_wisteria",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_wisteria",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13
+  },
+  {
+    "id": "festival_butterfly",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513354965038102e-11,
+    "overlapPct": 1.0872961599634525e-10
+  },
+  {
+    "id": "festival_butterfly",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.8496031426479316e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_butterfly",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 5.456968210637569e-14
+  },
+  {
+    "id": "festival_butterfly",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_academy",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513364873756267e-11,
+    "overlapPct": 1.0871132366525568e-10
+  },
+  {
+    "id": "festival_academy",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.849603018183066e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_academy",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_academy",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  }
+]

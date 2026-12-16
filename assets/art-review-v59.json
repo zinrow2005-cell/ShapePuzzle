@@ -1,0 +1,89 @@
+{
+  "newArtwork": "festival_birthday59",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "nine",
+      "pieces": 9,
+      "errorPercent": 6.230416182972931e-09,
+      "gap": 1.1448890308018989e-09,
+      "overlap": 1.0812073014676571e-08,
+      "faceSeamLength": 42.87084552368292,
+      "candidateCount": 26
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "festival_academy",
+      "pieces": 20,
+      "errorPercent": 1.2453449382832105e-08,
+      "gap": 2.8336452412812407e-08,
+      "overlap": 1.8075297703035176e-08,
+      "faceSeamLength": 103.66740129511774,
+      "candidateCount": 26
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_butterfly",
+      "pieces": 9,
+      "errorPercent": 3.1258551302926207e-09,
+      "gap": 0.0,
+      "overlap": 5.4569682106375694e-12,
+      "faceSeamLength": 52.94607412072278,
+      "candidateCount": 30
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_butterfly",
+      "pieces": 20,
+      "errorPercent": 1.1102230246251565e-13,
+      "gap": 0.0,
+      "overlap": -2.9103830456733704e-11,
+      "faceSeamLength": 91.7191054231383,
+      "candidateCount": 30
+    }
+  ],
+  "faceRegions": [
+    [
+      29,
+      46,
+      7.4,
+      10
+    ],
+    [
+      51,
+      39,
+      8,
+      10
+    ],
+    [
+      80,
+      48,
+      7.4,
+      10
+    ],
+    [
+      35,
+      17,
+      7,
+      9
+    ],
+    [
+      73,
+      19,
+      7.5,
+      10
+    ]
+  ],
+  "pending": [],
+  "hdLevelsValidated": 52,
+  "hdMaxAreaError": 0.017006422978194102
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "festival_newyear",
+    "style": "PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513364873756267e-11,
+    "overlapPct": 1.0871132366525568e-10
+  },
+  {
+    "id": "festival_newyear",
+    "style": "PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.849603018183066e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_newyear",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_newyear",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_christmas",
+    "style": "PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.151335534882648e-11,
+    "overlapPct": 1.0871132366525568e-10
+  },
+  {
+    "id": "festival_christmas",
+    "style": "PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.8496029904892454e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_christmas",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_christmas",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_halloween",
+    "style": "PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513364873756267e-11,
+    "overlapPct": 1.0871132366525568e-10
+  },
+  {
+    "id": "festival_halloween",
+    "style": "PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.849603018183066e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_halloween",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_halloween",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_hanami",
+    "style": "PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.151335534882648e-11,
+    "overlapPct": 1.0871132366525568e-10
+  },
+  {
+    "id": "festival_hanami",
+    "style": "PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453449382832105e-08,
+    "gapPct": 2.8496029904892454e-10,
+    "overlapPct": 1.817708940369587e-10
+  },
+  {
+    "id": "festival_hanami",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258551302926207e-09,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  },
+  {
+    "id": "festival_hanami",
+    "style": "CLASSIC_PUZZLES",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.1102230246251565e-13,
+    "gapPct": 0.0,
+    "overlapPct": 0.0
+  }
+]

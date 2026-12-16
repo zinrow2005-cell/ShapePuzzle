@@ -1,0 +1,85 @@
+{
+  "newArtwork": "festival_beach56",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "nine",
+      "pieces": 9,
+      "errorPercent": 6.230416182972931e-09,
+      "gap": 1.1448890308018989e-09,
+      "overlap": 1.0812073014676571e-08,
+      "faceSeamLength": 29.027783220316962,
+      "candidateCount": 23
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "nine",
+      "pieces": 20,
+      "errorPercent": 1.2453338360529642e-08,
+      "gap": 2.833645383352573e-08,
+      "overlap": 1.8078935681842268e-08,
+      "faceSeamLength": 33.036247140217085,
+      "candidateCount": 23
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_academy",
+      "pieces": 9,
+      "errorPercent": 3.1258551302926207e-09,
+      "gap": 0.0,
+      "overlap": 0,
+      "faceSeamLength": 43.904812333748396,
+      "candidateCount": 27
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "nine",
+      "pieces": 20,
+      "errorPercent": 7.771561172376096e-14,
+      "gap": 0.0,
+      "overlap": 3.2741809263825417e-11,
+      "faceSeamLength": 67.21486650625847,
+      "candidateCount": 27
+    }
+  ],
+  "faceRegions": [
+    [
+      26,
+      32,
+      6.8,
+      9.5
+    ],
+    [
+      47,
+      30,
+      6.1,
+      8.0
+    ],
+    [
+      67,
+      23,
+      6.0,
+      8.0
+    ],
+    [
+      83,
+      50,
+      6.4,
+      9.2
+    ]
+  ],
+  "pending": [
+    "festival_maple",
+    "festival_kitchen",
+    "festival_birthday"
+  ]
+}

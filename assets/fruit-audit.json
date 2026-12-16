@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fruit_pumpkin",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 1.0355459822974922e-07,
+    "gap_pct": 5.285490469422698e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_pumpkin",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.0754033219484427e-07,
+    "gap_pct": 9.741344374182305e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_onion",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 1.0091969482317609e-07,
+    "gap_pct": 5.2336495529731e-16,
+    "overlap_pct": -3.60034069737906e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_onion",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.1614262884762638e-07,
+    "gap_pct": 8.278066061656717e-16,
+    "overlap_pct": -1.20011356579302e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_blueberry",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 1.2831786744271767e-07,
+    "gap_pct": 3.387605948213488e-16,
+    "overlap_pct": 2.5874365697300553e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_blueberry",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.6628722843137211e-07,
+    "gap_pct": 6.314022726655259e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_radish",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 1.1499805552261932e-07,
+    "gap_pct": 3.312673259043758e-16,
+    "overlap_pct": -1.195481028109536e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_radish",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.5028696065400027e-07,
+    "gap_pct": 7.744582248540178e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_tomato",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 9.803433620447777e-08,
+    "gap_pct": 3.536379266057668e-16,
+    "overlap_pct": 1.1731721163267797e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_tomato",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 9.878736717539027e-08,
+    "gap_pct": 6.868796895756719e-16,
+    "overlap_pct": -2.3463442326535593e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_guava",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 3.706476237042011e-08,
+    "gap_pct": 1.9195698159040284e-16,
+    "overlap_pct": -3.676597977255326e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_guava",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.283558259679296e-07,
+    "gap_pct": 5.937295826103546e-16,
+    "overlap_pct": 4.902130636340435e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_apple",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 7.32805705006001e-08,
+    "gap_pct": 5.795062692784063e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_apple",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.6367026622887693e-07,
+    "gap_pct": 1.137596556762098e-15,
+    "overlap_pct": -4.0100508082811757e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_watermelon",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 7.544269653436686e-08,
+    "gap_pct": 3.127691639306009e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_watermelon",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.415020545181278e-07,
+    "gap_pct": 3.800744786603117e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_lily",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 1.1328571414281896e-07,
+    "gap_pct": 1.6394186181701095e-16,
+    "overlap_pct": 1.2754526019931301e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_lily",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.0019118867887755e-07,
+    "gap_pct": 5.110806653780494e-16,
+    "overlap_pct": 0.0,
+    "valid": true
+  },
+  {
+    "id": "fruit_mushroom",
+    "mode": "basic",
+    "count": 6,
+    "max_error_pct": 7.768095056093216e-08,
+    "gap_pct": 2.7740548646143635e-16,
+    "overlap_pct": 1.2848089018188476e-14,
+    "valid": true
+  },
+  {
+    "id": "fruit_mushroom",
+    "mode": "fine",
+    "count": 12,
+    "max_error_pct": 1.1970635593883117e-07,
+    "gap_pct": 7.330660531808663e-16,
+    "overlap_pct": 1.2848089018188476e-14,
+    "valid": true
+  }
+]

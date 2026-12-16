@@ -1,0 +1,122 @@
+[
+  {
+    "id": "festival_original",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": -1.8189894035458565e-14,
+    "maxMinRatio": 1.0000000000500402
+  },
+  {
+    "id": "festival_original",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13,
+    "maxMinRatio": 1.0000000000000013
+  },
+  {
+    "id": "festival_original",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": -1.8189894035458565e-14,
+    "maxMinRatio": 1.0000000000500402
+  },
+  {
+    "id": "festival_original",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13,
+    "maxMinRatio": 1.0000000000000013
+  },
+  {
+    "id": "festival_all",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10,
+    "maxMinRatio": 1.0000000001153762
+  },
+  {
+    "id": "festival_all",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10,
+    "maxMinRatio": 1.0000000002029712
+  },
+  {
+    "id": "festival_all",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": -1.8189894035458565e-14,
+    "maxMinRatio": 1.0000000000500402
+  },
+  {
+    "id": "festival_all",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13,
+    "maxMinRatio": 1.0000000000000013
+  },
+  {
+    "id": "festival_team",
+    "style": "theme",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10,
+    "maxMinRatio": 1.0000000001153762
+  },
+  {
+    "id": "festival_team",
+    "style": "theme",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10,
+    "maxMinRatio": 1.0000000002029712
+  },
+  {
+    "id": "festival_team",
+    "style": "classic",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": -1.8189894035458565e-14,
+    "maxMinRatio": 1.0000000000500402
+  },
+  {
+    "id": "festival_team",
+    "style": "classic",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13,
+    "maxMinRatio": 1.0000000000000013
+  }
+]

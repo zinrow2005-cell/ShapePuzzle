@@ -1,0 +1,55 @@
+{
+  "newArtwork": "festival_newyear52",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_all",
+      "pieces": 9,
+      "error": 0.0109212918052215,
+      "gap": 0.0,
+      "overlap": 1.528887666330305e-10,
+      "markedFaceSeamLength": 86.42443746225534
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "festival_all",
+      "pieces": 20,
+      "error": 0.01366456017863893,
+      "gap": 1.0820945462639275e-14,
+      "overlap": 0.0,
+      "markedFaceSeamLength": 137.63592287955044
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_christmas",
+      "pieces": 9,
+      "error": 3.1258551302926207e-09,
+      "gap": 0.0,
+      "overlap": -4.18367562815547e-15,
+      "markedFaceSeamLength": 64.3068118316919
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_christmas",
+      "pieces": 20,
+      "error": 1.1102230246251565e-13,
+      "gap": 0.0,
+      "overlap": -2.546585164964199e-15,
+      "markedFaceSeamLength": 116.85250561194279
+    }
+  ],
+  "pending": [
+    "festival_christmas",
+    "festival_halloween",
+    "festival_hanami"
+  ]
+}

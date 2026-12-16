@@ -1,0 +1,54 @@
+{
+  "newArtwork": "festival_funpark49",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_all",
+      "pieces": 9,
+      "error": 0.0109212918052215,
+      "gap": 0.0,
+      "overlap": 1.528887666330305e-10,
+      "markedFaceSeamLength": 49.60642726383283
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "festival_butterfly",
+      "pieces": 20,
+      "error": 1.2453449382832105e-08,
+      "gap": 2.8496031426479316e-12,
+      "overlap": 1.8177089403695872e-12,
+      "markedFaceSeamLength": 80.78396028408297
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_butterfly",
+      "pieces": 9,
+      "error": 3.1258551302926207e-09,
+      "gap": 0.0,
+      "overlap": 5.456968210637569e-16,
+      "markedFaceSeamLength": 61.67717069924807
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_academy",
+      "pieces": 20,
+      "error": 1.1102230246251565e-13,
+      "gap": 0.0,
+      "overlap": -5.093170329928398e-15,
+      "markedFaceSeamLength": 102.14829439223662
+    }
+  ],
+  "pending": [
+    "festival_wisteria",
+    "festival_butterfly"
+  ]
+}

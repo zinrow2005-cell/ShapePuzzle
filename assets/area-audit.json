@@ -1,0 +1,488 @@
+[
+  {
+    "id": "tanjiro",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 3.05810915479654e-05,
+    "gapPct": 8.082758606540183e-10,
+    "overlapPct": 1.2551192435982332e-10,
+    "maxMinRatio": 1.0000005474609122
+  },
+  {
+    "id": "tanjiro",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 4.893525618054895e-05,
+    "gapPct": 1.5062983543489057e-09,
+    "overlapPct": 2.8359483693613666e-10,
+    "maxMinRatio": 1.000000874621835
+  },
+  {
+    "id": "nezuko",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 3.0731417410834183e-09,
+    "gapPct": 2.1297344059894865e-10,
+    "overlapPct": 2.4671808531154298e-11,
+    "maxMinRatio": 1.0000000000604088
+  },
+  {
+    "id": "nezuko",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 1.1080758532955315e-08,
+    "gapPct": 4.250500448198394e-10,
+    "overlapPct": 1.1905160503840487e-10,
+    "maxMinRatio": 1.0000000001701463
+  },
+  {
+    "id": "zenitsu",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 3.610314660562608e-05,
+    "gapPct": 2.5495550796188567e-10,
+    "overlapPct": 0.0,
+    "maxMinRatio": 1.0000006854147396
+  },
+  {
+    "id": "zenitsu",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 6.199737407897032e-05,
+    "gapPct": 2.1588072515928397e-10,
+    "overlapPct": 6.242427537555791e-10,
+    "maxMinRatio": 1.0000012313228346
+  },
+  {
+    "id": "inosuke",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 0.07684019128961772,
+    "gapPct": 4.83447585345487e-08,
+    "overlapPct": 7.873967239264986e-10,
+    "maxMinRatio": 1.0012715543236366
+  },
+  {
+    "id": "inosuke",
+    "mode": "pieces",
+    "count": 12,
+    "maxErrorPct": 0.06508879141566837,
+    "gapPct": 3.334539554333848e-08,
+    "overlapPct": 1.4787111809910308e-10,
+    "maxMinRatio": 1.0011897710264455
+  },
+  {
+    "id": "shinobu",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 3.3817098332722395e-05,
+    "gapPct": 4.753286581106491e-10,
+    "overlapPct": 2.201889775671649e-10,
+    "maxMinRatio": 1.0000005196406525
+  },
+  {
+    "id": "shinobu",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 4.65069130983764e-05,
+    "gapPct": 6.422834592477223e-10,
+    "overlapPct": 5.207147204981913e-10,
+    "maxMinRatio": 1.0000008466186388
+  },
+  {
+    "id": "rengoku",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 5.060729613148851e-09,
+    "gapPct": 8.125041436502192e-10,
+    "overlapPct": 1.190320794223539e-10,
+    "maxMinRatio": 1.0000000000915616
+  },
+  {
+    "id": "rengoku",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 6.708178457159875e-09,
+    "gapPct": 5.983336487182161e-10,
+    "overlapPct": 7.627014581645098e-11,
+    "maxMinRatio": 1.000000000107287
+  },
+  {
+    "id": "giyu",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 5.586342499697139e-09,
+    "gapPct": 1.2534097387330057e-10,
+    "overlapPct": 9.823425783712452e-12,
+    "maxMinRatio": 1.0000000001030556
+  },
+  {
+    "id": "giyu",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 9.296519110080226e-09,
+    "gapPct": 1.558576392496868e-10,
+    "overlapPct": 1.2628804869885018e-10,
+    "maxMinRatio": 1.0000000001642297
+  },
+  {
+    "id": "tengen",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 0.08717779063427411,
+    "gapPct": 2.0258541148047518e-08,
+    "overlapPct": 3.5840397079785667e-09,
+    "maxMinRatio": 1.0013983209012198
+  },
+  {
+    "id": "tengen",
+    "mode": "pieces",
+    "count": 11,
+    "maxErrorPct": 0.06831880792278477,
+    "gapPct": 3.14364410085773e-08,
+    "overlapPct": 2.5501382575991254e-09,
+    "maxMinRatio": 1.0012065028315034
+  },
+  {
+    "id": "team",
+    "mode": "basicPieces",
+    "count": 4,
+    "maxErrorPct": 1.8862578166078947e-09,
+    "gapPct": 7.779564422991363e-11,
+    "overlapPct": -1.8395928433918454e-14,
+    "maxMinRatio": 1.0000000000366018
+  },
+  {
+    "id": "team",
+    "mode": "pieces",
+    "count": 8,
+    "maxErrorPct": 6.0874527640919496e-09,
+    "gapPct": 9.98582877975792e-11,
+    "overlapPct": 4.690961750649205e-12,
+    "maxMinRatio": 1.0000000000878388
+  },
+  {
+    "id": "hashira",
+    "mode": "basicPieces",
+    "count": 4,
+    "maxErrorPct": 0.05294868617498061,
+    "gapPct": 2.293099367543743e-08,
+    "overlapPct": 8.252344966907419e-11,
+    "maxMinRatio": 1.0010087318730876
+  },
+  {
+    "id": "hashira",
+    "mode": "pieces",
+    "count": 8,
+    "maxErrorPct": 0.0784720881190859,
+    "gapPct": 2.746293890407923e-08,
+    "overlapPct": 4.136151935192545e-09,
+    "maxMinRatio": 1.001564281872035
+  },
+  {
+    "id": "muichiro",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 4.2459899884939034e-05,
+    "gapPct": 7.572365585848833e-10,
+    "overlapPct": 9.806086866344183e-11,
+    "maxMinRatio": 1.000000722616767
+  },
+  {
+    "id": "muichiro",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 5.8808415892563914e-05,
+    "gapPct": 1.2705225493212144e-09,
+    "overlapPct": 3.164826822479306e-10,
+    "maxMinRatio": 1.0000009543626303
+  },
+  {
+    "id": "mitsuri",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 6.898503990271365e-09,
+    "gapPct": 5.862882548966167e-10,
+    "overlapPct": 4.5361112914052776e-11,
+    "maxMinRatio": 1.0000000001246578
+  },
+  {
+    "id": "mitsuri",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 8.933520589948785e-09,
+    "gapPct": 8.431570103323138e-10,
+    "overlapPct": 2.2461879713801143e-10,
+    "maxMinRatio": 1.0000000001721598
+  },
+  {
+    "id": "obanai",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 4.3262457738446614e-05,
+    "gapPct": 7.67800716700498e-10,
+    "overlapPct": 1.2829700809758107e-10,
+    "maxMinRatio": 1.0000006740585432
+  },
+  {
+    "id": "obanai",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 4.389490286804687e-05,
+    "gapPct": 9.106275901275757e-10,
+    "overlapPct": 3.4862882848579215e-10,
+    "maxMinRatio": 1.0000007786173941
+  },
+  {
+    "id": "sanemi",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 3.6329159303072345e-05,
+    "gapPct": 1.4726217151582588e-10,
+    "overlapPct": 2.3120949438990689e-10,
+    "maxMinRatio": 1.0000005843559108
+  },
+  {
+    "id": "sanemi",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 7.641408448222364e-05,
+    "gapPct": 8.135689358751474e-10,
+    "overlapPct": 3.975393535732049e-10,
+    "maxMinRatio": 1.0000010811024296
+  },
+  {
+    "id": "gyomei",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 3.678536250051323e-05,
+    "gapPct": 1.3639299399119907e-10,
+    "overlapPct": 1.3330301109978562e-10,
+    "maxMinRatio": 1.0000006803205503
+  },
+  {
+    "id": "gyomei",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 5.700046599166342e-05,
+    "gapPct": 4.4040051356719157e-10,
+    "overlapPct": 4.279156298819635e-10,
+    "maxMinRatio": 1.000001112283809
+  },
+  {
+    "id": "nine",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10,
+    "maxMinRatio": 1.0000000001153762
+  },
+  {
+    "id": "nine",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10,
+    "maxMinRatio": 1.0000000002029712
+  },
+  {
+    "id": "kanao",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 6.1814886542777e-09,
+    "gapPct": 2.879996136177581e-10,
+    "overlapPct": 9.02642744272914e-11,
+    "maxMinRatio": 1.0000000001150897
+  },
+  {
+    "id": "kanao",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 1.138616978479945e-08,
+    "gapPct": 4.965594655571111e-10,
+    "overlapPct": 2.158623316861495e-10,
+    "maxMinRatio": 1.000000000177935
+  },
+  {
+    "id": "genya",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 5.248368406540749e-09,
+    "gapPct": 1.5923727743093035e-10,
+    "overlapPct": 2.3325903485070584e-11,
+    "maxMinRatio": 1.0000000000840776
+  },
+  {
+    "id": "genya",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 1.0518685922278337e-08,
+    "gapPct": 3.656799937507914e-10,
+    "overlapPct": 1.23403558668353e-10,
+    "maxMinRatio": 1.0000000001875724
+  },
+  {
+    "id": "sabito",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 2.248590202924561e-09,
+    "gapPct": 2.0893863230442244e-10,
+    "overlapPct": 1.4084777971259518e-11,
+    "maxMinRatio": 1.0000000000412053
+  },
+  {
+    "id": "sabito",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 7.246181432662979e-09,
+    "gapPct": 8.899660383958317e-10,
+    "overlapPct": 6.728682567178979e-11,
+    "maxMinRatio": 1.000000000127308
+  },
+  {
+    "id": "makomo",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 4.494883618644252e-05,
+    "gapPct": 5.778178487993968e-10,
+    "overlapPct": 2.8265382091923486e-10,
+    "maxMinRatio": 1.0000008289471156
+  },
+  {
+    "id": "makomo",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 7.45062138540753e-05,
+    "gapPct": 8.727485590783939e-10,
+    "overlapPct": 8.616041943174088e-10,
+    "maxMinRatio": 1.000001220315535
+  },
+  {
+    "id": "muzan",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 2.178568436761452e-09,
+    "gapPct": 1.2424351734173805e-10,
+    "overlapPct": 7.309652057085002e-12,
+    "maxMinRatio": 1.0000000000384661
+  },
+  {
+    "id": "muzan",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 8.819311947405595e-09,
+    "gapPct": 2.0716820207534502e-10,
+    "overlapPct": 1.9730274549862688e-10,
+    "maxMinRatio": 1.0000000001577234
+  },
+  {
+    "id": "kokushibo",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 2.666267207018791e-09,
+    "gapPct": 5.266954512366096e-11,
+    "overlapPct": 7.963491178843896e-11,
+    "maxMinRatio": 1.0000000000518492
+  },
+  {
+    "id": "kokushibo",
+    "mode": "pieces",
+    "count": 15,
+    "maxErrorPct": 8.31151814040254e-09,
+    "gapPct": 6.701088268792057e-11,
+    "overlapPct": 1.6122775048609724e-10,
+    "maxMinRatio": 1.000000000140594
+  },
+  {
+    "id": "doma",
+    "mode": "basicPieces",
+    "count": 8,
+    "maxErrorPct": 4.048434607550888e-05,
+    "gapPct": 3.2898133799354315e-10,
+    "overlapPct": 3.089927495764267e-10,
+    "maxMinRatio": 1.0000006811862565
+  },
+  {
+    "id": "doma",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 4.6644860018929535e-05,
+    "gapPct": 5.904232337679001e-10,
+    "overlapPct": 3.4226021714031204e-10,
+    "maxMinRatio": 1.0000008323957816
+  },
+  {
+    "id": "akaza",
+    "mode": "basicPieces",
+    "count": 7,
+    "maxErrorPct": 5.4184434716830765e-09,
+    "gapPct": 3.7448835519213487e-11,
+    "overlapPct": 1.105099130492049e-11,
+    "maxMinRatio": 1.0000000000843265
+  },
+  {
+    "id": "akaza",
+    "mode": "pieces",
+    "count": 14,
+    "maxErrorPct": 8.262712736240019e-09,
+    "gapPct": 1.8462502509100714e-10,
+    "overlapPct": 8.656296085183035e-11,
+    "maxMinRatio": 1.0000000001422908
+  },
+  {
+    "id": "festival_original",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 3.1258329258321282e-09,
+    "gapPct": 0.0,
+    "overlapPct": -1.8189894035458565e-14,
+    "maxMinRatio": 1.0000000000500402
+  },
+  {
+    "id": "festival_original",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 7.771561172376096e-14,
+    "gapPct": 0.0,
+    "overlapPct": 3.2741809263825415e-13,
+    "maxMinRatio": 1.0000000000000013
+  },
+  {
+    "id": "festival_all",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10,
+    "maxMinRatio": 1.0000000001153762
+  },
+  {
+    "id": "festival_all",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10,
+    "maxMinRatio": 1.0000000002029712
+  },
+  {
+    "id": "festival_team",
+    "mode": "basicPieces",
+    "count": 9,
+    "maxErrorPct": 6.230416182972931e-09,
+    "gapPct": 1.1513365152875089e-11,
+    "overlapPct": 1.0872961599634525e-10,
+    "maxMinRatio": 1.0000000001153762
+  },
+  {
+    "id": "festival_team",
+    "mode": "pieces",
+    "count": 20,
+    "maxErrorPct": 1.2453338360529642e-08,
+    "gapPct": 2.849603161054478e-10,
+    "overlapPct": 1.8180747869913786e-10,
+    "maxMinRatio": 1.0000000002029712
+  }
+]

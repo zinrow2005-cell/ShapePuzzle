@@ -1,0 +1,83 @@
+{
+  "newArtwork": "festival_kitchen58",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "oldArtworkRetained": true,
+  "audit": [
+    {
+      "style": "PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_christmas",
+      "pieces": 9,
+      "errorPercent": 0.01276982921902814,
+      "gap": 4.36604639178495e-08,
+      "overlap": 2.055458026006818e-09,
+      "faceSeamLength": 42.391074416152264,
+      "candidateCount": 25
+    },
+    {
+      "style": "PUZZLES",
+      "mode": "pieces",
+      "template": "nine",
+      "pieces": 20,
+      "errorPercent": 1.2453338360529642e-08,
+      "gap": 2.833645383352573e-08,
+      "overlap": 1.8078935681842268e-08,
+      "faceSeamLength": 63.85353867047662,
+      "candidateCount": 25
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "basicPieces",
+      "template": "festival_christmas:art53",
+      "pieces": 9,
+      "errorPercent": 1.4876988529977098e-12,
+      "gap": 0.0,
+      "overlap": 1.8189894035458565e-12,
+      "faceSeamLength": 54.96708396267231,
+      "candidateCount": 29
+    },
+    {
+      "style": "CLASSIC_PUZZLES",
+      "mode": "pieces",
+      "template": "festival_siblings",
+      "pieces": 20,
+      "errorPercent": 2.575717417130363e-12,
+      "gap": 0.0,
+      "overlap": 0.0,
+      "faceSeamLength": 83.83444701822269,
+      "candidateCount": 29
+    }
+  ],
+  "faceRegions": [
+    [
+      22,
+      34,
+      7.5,
+      10
+    ],
+    [
+      43,
+      34,
+      7.4,
+      10
+    ],
+    [
+      64,
+      24,
+      6.6,
+      9
+    ],
+    [
+      86.5,
+      35,
+      7.6,
+      10.5
+    ]
+  ],
+  "pending": [
+    "festival_birthday"
+  ]
+}
